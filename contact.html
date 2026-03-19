@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | EstatePro</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    /* Dark Mode عام */
+.dark-mode {
+  background-color: #000;
+  color: #fff;
+}
+
+/* الفورم */
+.dark-mode #contactForm {
+  background-color: #111;
+  color: #fff;
+  box-shadow: 0 10px 25px rgba(255,255,255,0.1);
+}
+
+/* inputs */
+.dark-mode #contactForm input,
+.dark-mode #contactForm textarea {
+  background-color: #222;
+  color: #fff;
+  border: 1px solid #555;
+}
+
+/* placeholder */
+.dark-mode #contactForm input::placeholder,
+.dark-mode #contactForm textarea::placeholder {
+  color: #aaa;
+}
+
+/* focus */
+.dark-mode #contactForm input:focus,
+.dark-mode #contactForm textarea:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 10px rgba(13,110,253,0.5);
+}
+
+/* زر */
+.dark-mode #contactForm button {
+  background-color: #0d6efd;
+  border: none;
+}
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">EstatePro</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="properties.html">Properties</a></li>
+        <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <!-- Dark/Light Toggle Button -->
+<button id="modeToggle" class="btn btn-secondary ms-3">☀️</button>
+</nav>
+
+
+<section class="hero">
+    <div>
+        <h1>Contact Us EstatePro</h1>
+        <p>The Best Real Estate Marketing Company</p>
+        <a href="#properties" class="btn btn-primary btn-lg">Explore Properties</a>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="container py-5">
+  <h2 class="section-title text-center mb-4">Contact Us</h2>
+  <p class="text-center mb-5">
+    Have a question or want to work with us? Send us a message and we'll get back to you as soon as possible.
+  </p>
+
+<form id="contactForm" class="dark-mode">
+
+  <div class="row">
+
+    <!-- Name -->
+    <div class="col-md-6 mb-3">
+      <input type="text" id="name" class="form-control" placeholder="Name">
+      <small id="nameError" class="text-danger"></small>
+    </div>
+
+    <!-- Email -->
+    <div class="col-md-6 mb-3">
+      <input type="email" id="email" class="form-control" placeholder="Email">
+      <small id="emailError" class="text-danger"></small>
+    </div>
+
+  </div>
+
+  <div class="row">
+
+    <!-- Phone -->
+    <div class="col-md-6 mb-3">
+      <input type="text" id="phone" class="form-control" placeholder="Phone Number">
+      <small id="phoneError" class="text-danger"></small>
+    </div>
+
+    <!-- Date -->
+    <div class="col-md-6 mb-3">
+      <input type="date" id="date" class="form-control">
+      <small id="dateError" class="text-danger"></small>
+    </div>
+
+  </div>
+
+  <!-- Message -->
+  <div class="mb-3">
+    <textarea id="message" class="form-control" rows="5" placeholder="Message"></textarea>
+    <small id="messageError" class="text-danger"></small>
+  </div>
+
+  <button type="submit" class="btn btn-primary w-100">Send Message</button>
+
+</form>
+
+  <!-- Company Info -->
+  <div class="row mt-5 text-center">
+    <div class="col-md-4">
+      <h5>Address</h5>
+      <p>123 Main Street, Cairo, Egypt</p>
+    </div>
+    <div class="col-md-4">
+      <h5>Phone</h5>
+      <p>+20 123 456 789</p>
+    </div>
+    <div class="col-md-4">
+      <h5>Email</h5>
+      <p>info@estatepro.com</p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+
+<footer class="bg-dark text-white p-3" style="width: 100%;">
+  <div class="container d-flex justify-content-between align-items-center flex-wrap">
+
+    <!-- Left Text -->
+    <p class="mb-0">© 2026 EstatePro Real Estate Marketing Company</p>
+
+    <!-- Right Icons -->
+    <div class="social-icons">
+  <a href="#" class="text-white me-3">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+  <a href="#" class="text-white me-3">
+    <i class="fab fa-twitter"></i>
+  </a>
+  <a href="#" class="text-white me-3">
+    <i class="fab fa-linkedin-in"></i>
+  </a>
+  <a href="#" class="text-white">
+    <i class="fab fa-instagram"></i>
+  </a>
+</div>
+
+  </div>
+</footer>
+<script>
+  function openTeamModal(img, name, desc) {
+  document.getElementById("teamModal").style.display = "block";
+  document.getElementById("modalImg").src = img;
+  document.getElementById("modalName").innerText = name;
+  document.getElementById("modalDesc").innerText = desc;
+}
+
+const form = document.getElementById("contactForm");
+
+const nameInput = document.getElementById("name");
+const emailInput = document.getElementById("email");
+const phoneInput = document.getElementById("phone");
+const dateInput = document.getElementById("date");
+const messageInput = document.getElementById("message");
+
+const nameError = document.getElementById("nameError");
+const phoneError = document.getElementById("phoneError");
+const dateError = document.getElementById("dateError");
+const messageError = document.getElementById("messageError");
+
+form.addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  // تنظيف الأخطاء
+  nameError.textContent = "";
+  phoneError.textContent = "";
+  dateError.textContent = "";
+  messageError.textContent = "";
+
+  let name = nameInput.value.trim();
+  let email = emailInput.value.trim();
+  let phone = phoneInput.value.trim();
+  let date = dateInput.value;
+  let message = messageInput.value.trim();
+
+  // Name
+  if (name === "") {
+    nameError.textContent = "Please enter your name";
+    return;
+  }
+
+  // 🔥 EMAIL (ALERT فقط)
+  if (email === "") {
+    alert("Please enter your email");
+    return;
+  }
+
+  if (!email.includes("@") || !email.includes(".")) {
+    alert("Email must contain @ and .");
+    return;
+  }
+
+  // Phone
+  if (phone === "") {
+    phoneError.textContent = "Please enter your phone number";
+    return;
+  }
+
+  if (phone.length !== 11 || isNaN(phone)) {
+    phoneError.textContent = "Phone must be exactly 11 digits";
+    return;
+  }
+
+  // Date
+  if (date === "") {
+    dateError.textContent = "Please select a date";
+    return;
+  }
+
+  // Message
+  if (message === "") {
+    messageError.textContent = "Please enter your message";
+    return;
+  }
+
+  alert("Message sent successfully!");
+  form.reset();
+});
+
+const modeToggle = document.getElementById('modeToggle');
+
+modeToggle.addEventListener('click', () => {
+  document.body.classList.toggle('dark-mode');
+
+  // تغيير أيقونة الزر
+  if(document.body.classList.contains('dark-mode')) {
+    modeToggle.textContent = "🌙"; // Dark mode icon
+  } else {
+    modeToggle.textContent = "☀️"; // Light mode icon
+  }
+});
+</script>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

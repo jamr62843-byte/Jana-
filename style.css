@@ -1,0 +1,265 @@
+body{
+font-family:Arial;
+}
+
+/* Dark Mode */
+body.dark-mode {
+  background-color: #000; /* أسود للخلفية */
+  color: #fff; /* أبيض للنصوص */
+}
+
+/* للـ Team Cards */
+.dark-mode .card {
+  background-color: #1a1a1a; /* أسود غامق للكارد */
+  color: #fff;
+}
+
+/* للقسم كله لو محتاجة */
+.dark-mode #team {
+  background-color: #000;
+  color: #fff;
+}
+
+/* للـ Navbar */
+.dark-mode .navbar {
+  background-color: #111;
+}
+
+/* للـ Footer */
+.dark-mode footer {
+  background-color: #111;
+  color: #fff;
+}
+#team {
+    background-color: #f8f9fa;
+    color: #000;
+    transition: background-color 0.3s, color 0.3s;
+    padding: 60px 0;
+  }
+
+  .card {
+    transition: background-color 0.3s, color 0.3s;
+  }
+
+  /* Dark Mode */
+  body.dark-mode {
+    background-color: #000;
+    color: #fff;
+  }
+
+  body.dark-mode #team {
+    background-color: #000;
+    color: #fff;
+  }
+
+  body.dark-mode .card {
+    background-color: #1a1a1a;
+    color: #fff;
+  }
+
+  .toggle-btn {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 999;
+  }
+
+.hero{
+height:90vh;
+background:url("img/home.jpg") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:rgb(9, 9, 9);
+}
+
+.hero h1{
+font-size:60px;
+font-weight:bold;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:40px;
+}
+
+.card img{
+height:220px;
+object-fit:cover;
+}
+
+footer{
+margin-top:40px;
+}
+
+#topBtn{
+position:fixed;
+bottom:20px;
+right:20px;
+display:none;
+background:#0d6efd;
+color:white;
+border:none;
+padding:10px 15px;
+border-radius:5px;
+}
+
+
+
+/* Services Hover Effect */
+
+.card {
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.card img {
+  transition: 0.3s ease;
+}
+
+.card:hover img {
+  transform: scale(1.1);
+}
+
+.card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+
+
+.property-img { 
+    cursor: pointer; 
+}
+/* Properties Hover */
+
+#properties .card {
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+#properties .card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* تكبير الصورة */
+#properties .card img {
+  transition: transform 0.4s ease;
+}
+
+#properties .card:hover img {
+  transform: scale(1.1);
+}
+
+/* تغيير لون العنوان */
+#properties .card h5 {
+  transition: color 0.3s;
+}
+
+#properties .card:hover h5 {
+  color: #0d6efd;
+}
+  #lightboxModal { 
+    display:none; 
+    position:fixed; 
+    top:0; 
+    left:0; 
+    width:100%; 
+    height:100%; 
+    background:rgba(0,0,0,0.9); 
+    justify-content:center; 
+    align-items:center; 
+    z-index:1050; 
+}
+  #lightboxImage { 
+    max-width:90%; 
+    max-height:90%; 
+}
+  #closeLightbox, #prev, #next { 
+    position:absolute; 
+    font-size:2rem; 
+    color:white; 
+    cursor:pointer; 
+    user-select:none;
+}
+  #closeLightbox { 
+    top:20px; 
+    right:30px; 
+}
+  #prev { 
+    top:50%; 
+    left:30px; 
+    transform:translateY(-50%);
+}
+  #next { 
+    top:50%; 
+    right:30px; 
+    transform:translateY(-50%); 
+}
+
+
+/* تحسين الفورم */
+#contactForm {
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* input */
+#contactForm input,
+#contactForm textarea {
+  border-radius: 10px;
+  padding: 12px;
+  transition: 0.3s;
+}
+
+/* focus */
+#contactForm input:focus,
+#contactForm textarea:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 10px rgba(13,110,253,0.3);
+}
+
+/* زر */
+#contactForm button {
+  border-radius: 10px;
+  padding: 12px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+#contactForm button:hover {
+  background: #0b5ed7;
+}
+
+
+
+.social-icons {
+  list-style: none;
+}
+
+.social-icons a::before {
+  content: none !important;
+}
+.social-icons a {
+  display: inline-block;
+  transition: all 0.3s ease; 
+  color: white; 
+}
+
+.social-icons a:hover {
+  color: #286dd4; 
+  transform: scale(1.2); 
+}
+
+
+
+/* Dark Mode عام */
+.dark-mode {
+  background-color: #000;
+  color: #fff;
+}
+
